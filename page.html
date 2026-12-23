@@ -1,0 +1,744 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>NOCTIS — Wear the Night | Drop 04: After Hours</title>
+<meta name="description" content="NOCTIS is an independent clothing studio making elevated essentials for the after-hours. Explore Drop 04: After Hours — limited runs, heavyweight organic cotton, worldwide shipping.">
+<meta name="theme-color" content="#0b0b0c">
+<meta property="og:title" content="NOCTIS — Wear the Night">
+<meta property="og:description" content="Elevated essentials for the hours the city forgets. Drop 04: After Hours is live.">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230b0b0c'/%3E%3Cpath d='M32 8c1.6 14.4 9.6 22.4 24 24-14.4 1.6-22.4 9.6-24 24-1.6-14.4-9.6-22.4-24-24 14.4-1.6 22.4-9.6 24-24Z' fill='%23d8ff3e'/%3E%3C/svg%3E">
+<script>document.documentElement.classList.add('js');</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preconnect" href="https://images.unsplash.com">
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Manrope:wght@400;500;600;700&family=Syne:wght@600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- ══════════ SVG SPRITE ══════════ -->
+<svg class="svg-sprite" aria-hidden="true" focusable="false" width="0" height="0">
+  <symbol id="i-star" viewBox="0 0 24 24"><path fill="currentColor" d="M12 0c.6 7.4 4.6 11.4 12 12-7.4.6-11.4 4.6-12 12-.6-7.4-4.6-11.4-12-12C7.4 11.4 11.4 7.4 12 0Z"/></symbol>
+  <symbol id="i-arrow" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M4 12h15m-6-6 6 6-6 6"/></symbol>
+  <symbol id="i-arrow-up" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M7 17 17 7M8 7h9v9"/></symbol>
+  <symbol id="i-arrow-down" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M12 4v15m-6-6 6 6 6-6"/></symbol>
+  <symbol id="i-close" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" d="M5 5l14 14M19 5 5 19"/></symbol>
+  <symbol id="i-plus" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" d="M12 5v14M5 12h14"/></symbol>
+  <symbol id="i-minus" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" d="M5 12h14"/></symbol>
+  <symbol id="i-check" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="m5 12.5 4.5 4.5L19 6.5"/></symbol>
+  <symbol id="i-bag" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" d="M5.5 8.5h13l1 11.5h-15l1-11.5ZM9 8.5V7a3 3 0 0 1 6 0v1.5"/></symbol>
+  <symbol id="i-lock" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" d="M7 10.5V7.5a5 5 0 0 1 10 0v3M5.5 10.5h13v9h-13z"/></symbol>
+  <symbol id="i-shield" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" d="M12 3.5 5 6v5.5c0 4.2 3 7.5 7 9 4-1.5 7-4.8 7-9V6l-7-2.5Z"/><path fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" d="m9 12 2.2 2.2 4-4.2"/></symbol>
+  <symbol id="i-edit" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" d="m4 20 1-4.5L16.5 4a2.1 2.1 0 0 1 3 3L8 18.5 4 20ZM14.5 6l3 3"/></symbol>
+  <symbol id="i-trash" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" d="M4 7h16M9.5 7V4.5h5V7M6.5 7l.8 12.5h9.4L17.5 7M10 11v5M14 11v5"/></symbol>
+  <symbol id="i-upload" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" d="M12 15V3.5M7.5 8 12 3.5 16.5 8M4 15v4.5h16V15"/></symbol>
+  <symbol id="i-download" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" d="M12 3.5V15m-4.5-4.5L12 15l4.5-4.5M4 15v4.5h16V15"/></symbol>
+  <symbol id="i-chev-up" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="m6 14.5 6-6 6 6"/></symbol>
+  <symbol id="i-chev-down" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="m6 9.5 6 6 6-6"/></symbol>
+  <symbol id="i-image" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" d="M4 5.5h16v13H4zM4 16l4.5-4.5 3.5 3.5 3-3L20 17"/><circle cx="9" cy="9" r="1.2" fill="currentColor"/></symbol>
+</svg>
+
+<a class="skip-link" href="#main">Skip to content</a>
+
+<!-- ══════════ PRELOADER ══════════ -->
+<div class="preloader" id="preloader" aria-hidden="true">
+  <div class="preloader-inner">
+    <div class="preloader-logo">NOCTIS<sup>®</sup></div>
+    <div class="preloader-meta">
+      <span>Loading the after-hours</span>
+      <span id="preloaderPct">00</span>
+    </div>
+  </div>
+  <div class="preloader-bar"><span id="preloaderBar"></span></div>
+</div>
+
+<div class="scroll-progress" aria-hidden="true"><span id="scrollBar"></span></div>
+
+<!-- ══════════ HEADER ══════════ -->
+<header class="site-header" id="siteHeader">
+  <div class="announce">
+    <div class="container announce-inner">
+      <span class="announce-item"><i class="pulse" aria-hidden="true"></i> <span id="announceText">Drop 04 — After Hours is live</span></span>
+      <span class="announce-item announce-mid" id="announceShip">Free worldwide shipping over $150</span>
+      <span class="announce-item">Limited run · Never restocked</span>
+    </div>
+  </div>
+  <nav class="nav container" aria-label="Primary">
+    <a class="logo" href="#top" aria-label="NOCTIS — back to top">NOCTIS<sup>®</sup></a>
+    <ul class="nav-links">
+      <li><a href="#drop" data-nav="drop">The Drop</a></li>
+      <li><a href="#manifesto" data-nav="manifesto">Manifesto</a></li>
+      <li><a href="#lookbook" data-nav="lookbook">Lookbook</a></li>
+      <li><a href="#reviews" data-nav="reviews">Reviews</a></li>
+    </ul>
+    <div class="nav-actions">
+      <button class="bag-btn" id="bagBtn" type="button" aria-label="Open bag, 0 items" aria-haspopup="dialog">
+        <span class="bag-btn-label">Bag</span>
+        <span class="bag-count" id="bagCount">0</span>
+      </button>
+      <button class="menu-btn" id="menuBtn" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="mobileMenu">
+        <span></span><span></span>
+      </button>
+    </div>
+  </nav>
+</header>
+
+<!-- ══════════ MOBILE MENU ══════════ -->
+<div class="mobile-menu" id="mobileMenu" aria-hidden="true">
+  <div class="container mobile-top">
+    <a class="logo" href="#top" data-menu-link>NOCTIS<sup>®</sup></a>
+    <button class="icon-btn" id="menuClose" type="button" aria-label="Close menu"><svg class="ico"><use href="#i-close"/></svg></button>
+  </div>
+  <nav class="container mobile-nav" aria-label="Mobile">
+    <a href="#drop" data-menu-link><span>01</span> The Drop</a>
+    <a href="#manifesto" data-menu-link><span>02</span> Manifesto</a>
+    <a href="#lookbook" data-menu-link><span>03</span> Lookbook</a>
+    <a href="#reviews" data-menu-link><span>04</span> Reviews</a>
+    <a href="#newsletter" data-menu-link><span>05</span> Join the list</a>
+  </nav>
+  <div class="container mobile-foot">
+    <span>Wear the night.</span>
+    <span>hello@noctis.studio</span>
+  </div>
+</div>
+
+<main id="main">
+
+<!-- ══════════ HERO ══════════ -->
+<section class="hero" id="top" aria-labelledby="hero-title">
+  <div class="hero-glow" id="heroGlow" aria-hidden="true"></div>
+  <div class="container hero-grid">
+    <div class="hero-copy">
+      <p class="eyebrow hero-eyebrow"><i class="dot" aria-hidden="true"></i> Drop 04 — After Hours</p>
+      <h1 class="hero-title" id="hero-title" aria-label="Wear the night.">
+        <span class="hero-line" data-hero-line="1" aria-hidden="true"><span class="hero-line-inner">Wear</span></span>
+        <span class="hero-line hero-line--serif" data-hero-line="2" aria-hidden="true"><span class="hero-line-inner"><em>the</em></span></span>
+        <span class="hero-line" data-hero-line="3" aria-hidden="true"><span class="hero-line-inner">Night<span class="accent-dot">.</span></span></span>
+      </h1>
+      <div class="hero-copy-bottom">
+        <p class="hero-sub">Elevated essentials for the hours the city forgets. Cut sharp, worn soft, built to outlast the noise.</p>
+        <div class="hero-cta">
+          <a class="btn btn--accent" href="#drop"><span>Shop the drop</span><svg class="ico"><use href="#i-arrow"/></svg></a>
+          <a class="btn btn--ghost" href="#lookbook"><span>View lookbook</span></a>
+        </div>
+      </div>
+    </div>
+
+    <div class="hero-visual">
+      <div class="hero-visual-scroll" id="heroVisualScroll">
+        <div class="hero-tilt" id="heroTilt">
+          <div class="hero-frame">
+            <img src="https://images.unsplash.com/photo-1614252369475-531eba835eb1?auto=format&fit=crop&w=1000&h=1250&q=82&crop=faces" alt="Model wearing a cognac leather jacket and sunglasses against a dark backdrop" width="1000" height="1250" fetchpriority="high" decoding="async">
+            <span class="hero-frame-shade" aria-hidden="true"></span>
+            <span class="hero-frame-label" aria-hidden="true">Look 02 — Leather Weather</span>
+          </div>
+
+          <div class="hero-badge" aria-hidden="true">
+            <svg class="badge-ring" viewBox="0 0 160 160">
+              <defs><path id="badge-circle" d="M80,80 m-62,0 a62,62 0 1,1 124,0 a62,62 0 1,1 -124,0"/></defs>
+              <text><textPath href="#badge-circle" startOffset="0">NEW SEASON • DROP 04 • AFTER HOURS • SS/26 • </textPath></text>
+            </svg>
+            <svg class="ico badge-arrow"><use href="#i-arrow-down"/></svg>
+          </div>
+
+          <button class="hero-tag" type="button" id="heroTag" data-quick="bomber" aria-label="Quick view: Afterhours Bomber, $210">
+            <img id="heroTagImg" src="https://images.unsplash.com/photo-1591047139829-d91aecb6caea?auto=format&fit=crop&w=120&h=120&q=70" alt="" width="52" height="52">
+            <span class="hero-tag-copy"><small>Featured piece</small><strong id="heroTagName">Afterhours Bomber</strong></span>
+            <span class="hero-tag-price" id="heroTagPrice">$210</span>
+            <span class="hero-tag-plus" aria-hidden="true"><svg class="ico"><use href="#i-plus"/></svg></span>
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="hero-side" aria-hidden="true">Est. 2019 — London / Lagos / Worldwide</div>
+
+  <div class="container hero-bottom">
+    <a class="scroll-cue" href="#manifesto" aria-label="Scroll to explore">
+      <span class="scroll-mouse" aria-hidden="true"><i></i></span>
+      <span>Scroll to explore</span>
+    </a>
+    <span class="hero-bottom-mid" id="heroCountdown">New collection · SS/26</span>
+    <span class="hero-bottom-end"><i class="dot" aria-hidden="true"></i> <span id="heroPieces">06</span> pieces · Limited run</span>
+  </div>
+</section>
+
+<!-- ══════════ TICKER BANDS ══════════ -->
+<div class="ticker-stack" aria-hidden="true">
+  <div class="ticker ticker--accent">
+    <div class="marquee"><div class="marquee-track ticker-track" data-marquee>
+      <div class="marquee-group">
+        <span>Drop 04 — After Hours</span><svg class="ico ticker-star"><use href="#i-star"/></svg>
+        <span>Limited run of 120</span><svg class="ico ticker-star"><use href="#i-star"/></svg>
+        <span class="ticker-ship">Free shipping over $150</span><svg class="ico ticker-star"><use href="#i-star"/></svg>
+        <span>Never restocked</span><svg class="ico ticker-star"><use href="#i-star"/></svg>
+      </div>
+    </div></div>
+  </div>
+  <div class="ticker ticker--dark">
+    <div class="marquee"><div class="marquee-track ticker-track ticker-track--reverse" data-marquee>
+      <div class="marquee-group">
+        <span>Heavyweight organic cotton</span><i>✦</i>
+        <span>Small-batch production</span><i>✦</i>
+        <span>2-year repair promise</span><i>✦</i>
+        <span>Worldwide dispatch in 48h</span><i>✦</i>
+      </div>
+    </div></div>
+  </div>
+</div>
+
+<!-- ══════════ MANIFESTO ══════════ -->
+<section class="manifesto section" id="manifesto" aria-labelledby="manifesto-title">
+  <div class="container">
+    <div class="section-head" data-reveal>
+      <span class="eyebrow"><i class="dot" aria-hidden="true"></i> 01 — Manifesto</span>
+      <span class="section-note">Independent since 2019</span>
+    </div>
+
+    <div class="manifesto-grid">
+      <div class="manifesto-copy">
+        <h2 class="display manifesto-title" id="manifesto-title" data-reveal>Clothes for the hours <em>the city forgets.</em></h2>
+        <p class="manifesto-lead" data-words>We don't chase seasons. We build a uniform for the after-hours — heavyweight cotton, honest hardware, silhouettes that stay sharp long after the lights go out. Small runs. Fair making. Zero filler.</p>
+
+        <ul class="manifesto-list" data-reveal style="--d:120ms">
+          <li><svg class="ico"><use href="#i-check"/></svg> 280–420gsm fabrics, woven not printed</li>
+          <li><svg class="ico"><use href="#i-check"/></svg> GOTS-certified organic &amp; recycled fibres</li>
+          <li><svg class="ico"><use href="#i-check"/></svg> Made in a family-run atelier in Porto, Portugal</li>
+        </ul>
+
+        <div class="manifesto-sign" data-reveal style="--d:200ms">
+          <span class="sign-mark">N</span>
+          <span><strong>The NOCTIS studio</strong><small>London — est. 2019</small></span>
+        </div>
+      </div>
+
+      <div class="manifesto-gallery">
+        <figure class="m-img m-img--tall" data-parallax="0.08">
+          <img src="https://images.unsplash.com/photo-1445205170230-053b83016050?auto=format&fit=crop&w=900&h=1100&q=80" alt="Warmly lit clothing rail filled with neutral-toned garments in the NOCTIS studio" width="900" height="1100" loading="lazy" decoding="async">
+        </figure>
+        <figure class="m-img m-img--small" data-parallax="-0.09">
+          <img src="https://images.unsplash.com/photo-1507680434567-5739c80be1ac?auto=format&fit=crop&w=700&h=700&q=80" alt="Close-up of a wrist wearing a minimal watch, adjusting the cuff of a dark overshirt" width="700" height="700" loading="lazy" decoding="async">
+        </figure>
+        <div class="m-caption" data-parallax="-0.04">
+          <svg class="ico"><use href="#i-star"/></svg>
+          <span><strong>Studio 04 — East London</strong><small>Every piece is cut, checked and numbered by hand.</small></span>
+        </div>
+        <span class="m-sticker" aria-hidden="true">SS/26</span>
+      </div>
+    </div>
+
+    <div class="stats" role="list" aria-label="NOCTIS in numbers">
+      <div class="stat" role="listitem" data-reveal>
+        <span class="stat-num" data-count="24" data-decimals="0" data-suffix="K+">24K+</span>
+        <span class="stat-label">Pieces out in the wild</span>
+      </div>
+      <div class="stat" role="listitem" data-reveal style="--d:80ms">
+        <span class="stat-num" data-count="4.9" data-decimals="1" data-suffix="/5">4.9/5</span>
+        <span class="stat-label">From 1,200+ verified reviews</span>
+      </div>
+      <div class="stat" role="listitem" data-reveal style="--d:160ms">
+        <span class="stat-num" data-count="100" data-decimals="0" data-suffix="%">100%</span>
+        <span class="stat-label">Organic &amp; recycled fibres</span>
+      </div>
+      <div class="stat" role="listitem" data-reveal style="--d:240ms">
+        <span class="stat-num" data-count="48" data-decimals="0" data-suffix="h">48h</span>
+        <span class="stat-label">Global dispatch, door to door</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════ THE DROP — PINNED HORIZONTAL RAIL ══════════ -->
+<section class="drop" id="drop" aria-labelledby="drop-title">
+  <div class="drop-pin" id="dropPin">
+    <div class="container drop-top">
+      <div class="drop-title-wrap">
+        <span class="eyebrow"><i class="dot" aria-hidden="true"></i> 02 — Drop 04: After Hours</span>
+        <h2 class="display drop-title" id="drop-title">The <em>Drop</em></h2>
+      </div>
+      <p class="drop-sub" id="dropSub">Six pieces, cut in small runs of 120 and never restocked. Keep scrolling — the rail moves with you. Tap any piece for the full story.</p>
+    </div>
+
+    <div class="drop-viewport" id="dropViewport">
+      <div class="drop-track" id="dropTrack">
+
+        <div class="drop-intro">
+          <span class="drop-big" aria-hidden="true">04</span>
+          <div class="drop-intro-body">
+            <p class="drop-intro-kicker">After Hours</p>
+            <h3 class="drop-intro-title">Six pieces.<br><em>Zero filler.</em></h3>
+            <p class="drop-intro-copy">A tight edit for the after-hours. Layer it, strip it back, make it yours — every piece is designed to work with everything else in the drop.</p>
+          </div>
+          <span class="drop-intro-hint">Keep scrolling <svg class="ico"><use href="#i-arrow"/></svg></span>
+        </div>
+
+        <article class="product-card" data-product="midnight-tee">
+          <button class="product-media" type="button" data-quick="midnight-tee" aria-label="Quick view: Midnight Tee, $58">
+            <img src="https://images.unsplash.com/photo-1583743814966-8936f5b7be1a?auto=format&fit=crop&w=700&h=875&q=78" alt="Midnight Tee — black organic cotton t-shirt with small NOCTIS chest print on a wooden hanger" width="700" height="875" decoding="async">
+            <span class="product-tag product-tag--hot">Best seller</span>
+            <span class="product-index" aria-hidden="true">01</span>
+            <span class="product-quick"><span>Quick view</span><svg class="ico"><use href="#i-plus"/></svg></span>
+          </button>
+          <div class="product-info">
+            <div><h3>Midnight Tee</h3><p>Heavyweight organic cotton</p></div>
+            <span class="price">$58</span>
+          </div>
+        </article>
+
+        <article class="product-card" data-product="bomber">
+          <button class="product-media" type="button" data-quick="bomber" aria-label="Quick view: Afterhours Bomber, $210">
+            <img src="https://images.unsplash.com/photo-1591047139829-d91aecb6caea?auto=format&fit=crop&w=700&h=875&q=78" alt="Afterhours Bomber — burnt-clay washed satin bomber jacket held on a hanger against a warm grey wall" width="700" height="875" decoding="async">
+            <span class="product-tag product-tag--hot">New</span>
+            <span class="product-index" aria-hidden="true">02</span>
+            <span class="product-quick"><span>Quick view</span><svg class="ico"><use href="#i-plus"/></svg></span>
+          </button>
+          <div class="product-info">
+            <div><h3>Afterhours Bomber</h3><p>Washed satin · Burnt clay</p></div>
+            <span class="price">$210</span>
+          </div>
+        </article>
+
+        <article class="product-card" data-product="ghost-tee">
+          <button class="product-media" type="button" data-quick="ghost-tee" aria-label="Quick view: Ghost Graphic Tee, $64">
+            <img src="https://images.unsplash.com/photo-1503342217505-b0a15ec3261c?auto=format&fit=crop&w=700&h=875&q=78&crop=faces" alt="Model with long blonde hair wearing the Ghost Graphic Tee with a white skeleton-hand print against a pink wall" width="700" height="875" decoding="async">
+            <span class="product-tag">Limited</span>
+            <span class="product-index" aria-hidden="true">03</span>
+            <span class="product-quick"><span>Quick view</span><svg class="ico"><use href="#i-plus"/></svg></span>
+          </button>
+          <div class="product-info">
+            <div><h3>Ghost Graphic Tee</h3><p>Relaxed fit · Hand-pulled print</p></div>
+            <span class="price">$64</span>
+          </div>
+        </article>
+
+        <article class="product-card" data-product="static-hoodie">
+          <button class="product-media" type="button" data-quick="static-hoodie" aria-label="Quick view: Static Hoodie, $128">
+            <img src="https://images.unsplash.com/photo-1578768079052-aa76e52ff62e?auto=format&fit=crop&w=700&h=875&q=78" alt="Model seen from behind wearing the Static Hoodie in terracotta on dark concrete steps" width="700" height="875" decoding="async">
+            <span class="product-tag product-tag--hot">New</span>
+            <span class="product-index" aria-hidden="true">04</span>
+            <span class="product-quick"><span>Quick view</span><svg class="ico"><use href="#i-plus"/></svg></span>
+          </button>
+          <div class="product-info">
+            <div><h3>Static Hoodie</h3><p>420gsm brushed fleece</p></div>
+            <span class="price">$128</span>
+          </div>
+        </article>
+
+        <article class="product-card" data-product="field-overshirt">
+          <button class="product-media" type="button" data-quick="field-overshirt" aria-label="Quick view: Field Overshirt, $185">
+            <img src="https://images.unsplash.com/photo-1544022613-e87ca75a784a?auto=format&fit=crop&w=700&h=875&q=78" alt="Model in a beanie wearing the olive Field Overshirt layered over a white tee" width="700" height="875" decoding="async">
+            <span class="product-tag">Core</span>
+            <span class="product-index" aria-hidden="true">05</span>
+            <span class="product-quick"><span>Quick view</span><svg class="ico"><use href="#i-plus"/></svg></span>
+          </button>
+          <div class="product-info">
+            <div><h3>Field Overshirt</h3><p>Garment-dyed cotton twill</p></div>
+            <span class="price">$185</span>
+          </div>
+        </article>
+
+        <article class="product-card" data-product="eclipse-shades">
+          <button class="product-media" type="button" data-quick="eclipse-shades" aria-label="Quick view: Eclipse Shades, $95">
+            <img src="https://images.unsplash.com/photo-1572635196237-14b3f281503f?auto=format&fit=crop&w=700&h=875&q=78" alt="Eclipse Shades — black acetate sunglasses with smoke lenses on a clean off-white surface" width="700" height="875" decoding="async">
+            <span class="product-tag">Accessory</span>
+            <span class="product-index" aria-hidden="true">06</span>
+            <span class="product-quick"><span>Quick view</span><svg class="ico"><use href="#i-plus"/></svg></span>
+          </button>
+          <div class="product-info">
+            <div><h3>Eclipse Shades</h3><p>Italian acetate · UV400</p></div>
+            <span class="price">$95</span>
+          </div>
+        </article>
+
+      </div>
+    </div>
+
+    <div class="container drop-foot">
+      <span class="drop-foot-hint"><span class="drop-foot-line" aria-hidden="true"></span> Scroll to move the rail</span>
+      <div class="drop-progress" aria-hidden="true"><span id="dropBar"></span></div>
+      <span class="drop-count" aria-hidden="true"><span id="dropCount">00</span> / <span id="dropTotal">06</span></span>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════ QUOTE BANNER ══════════ -->
+<section class="quote" aria-labelledby="quote-title">
+  <div class="quote-bg" data-parallax="0.1" aria-hidden="true">
+    <img src="https://images.unsplash.com/photo-1539109136881-3be0616acf4b?auto=format&fit=crop&w=1920&h=1280&q=80&crop=faces" alt="" width="1920" height="1280" loading="lazy" decoding="async">
+  </div>
+  <div class="quote-shade" aria-hidden="true"></div>
+  <div class="container quote-inner">
+    <span class="eyebrow quote-eyebrow" data-reveal><i class="dot" aria-hidden="true"></i> The philosophy</span>
+    <blockquote class="quote-text" id="quote-title" data-reveal style="--d:100ms">Elegance is a decision <em>you make after dark.</em></blockquote>
+    <cite data-reveal style="--d:220ms">— NOCTIS, Vol. IV</cite>
+  </div>
+</section>
+
+<!-- ══════════ LOOKBOOK ══════════ -->
+<section class="lookbook section" id="lookbook" aria-labelledby="lookbook-title">
+  <div class="container">
+    <div class="section-head" data-reveal>
+      <span class="eyebrow"><i class="dot" aria-hidden="true"></i> 03 — Lookbook</span>
+      <span class="section-note">Shot on 35mm · London, 2026</span>
+    </div>
+
+    <div class="lookbook-head">
+      <h2 class="display" id="lookbook-title" data-reveal>After <em>hours</em></h2>
+      <p data-reveal style="--d:120ms">Shot between the last train and first light. Five looks from Drop 04, styled the way we wear them — loose, layered, a little unbothered.</p>
+    </div>
+
+    <div class="lookbook-grid">
+      <div class="lg-col lg-col--1">
+        <figure class="look look--a" data-parallax="0.06">
+          <div class="look-img" data-reveal="clip">
+            <img src="https://images.unsplash.com/photo-1483985988355-763728e1935b?auto=format&fit=crop&w=900&h=1125&q=80&crop=faces" alt="Model in a burgundy belted coat and cat-eye sunglasses adjusting her glove" width="900" height="1125" loading="lazy" decoding="async">
+          </div>
+          <figcaption><span>01</span> The Overcoat <em>— Burgundy</em></figcaption>
+        </figure>
+        <figure class="look look--d" data-parallax="-0.06">
+          <div class="look-img" data-reveal="clip">
+            <img src="https://images.unsplash.com/photo-1529139574466-a303027c1d8b?auto=format&fit=crop&w=700&h=875&q=80&crop=faces" alt="Model in a red graphic sweatshirt and black jacket looking up against a teal sky" width="700" height="875" loading="lazy" decoding="async">
+          </div>
+          <figcaption><span>03</span> Off-Duty <em>— Scarlet</em></figcaption>
+        </figure>
+      </div>
+
+      <div class="lg-col lg-col--2">
+        <figure class="look look--b" data-parallax="-0.09">
+          <div class="look-img" data-reveal="clip">
+            <img src="https://images.unsplash.com/photo-1487222477894-8943e31ef7b2?auto=format&fit=crop&w=800&h=1000&q=80&crop=faces" alt="Model in a cognac leather biker jacket and round sunglasses against a soft pink city backdrop" width="800" height="1000" loading="lazy" decoding="async">
+          </div>
+          <figcaption><span>02</span> Leather Weather <em>— Cognac</em></figcaption>
+        </figure>
+      </div>
+
+      <div class="lg-col lg-col--3">
+        <figure class="look look--c" data-parallax="0.1">
+          <div class="look-img" data-reveal="clip">
+            <img src="https://images.unsplash.com/photo-1608234808654-2a8875faa7fd?auto=format&fit=crop&w=700&h=900&q=80&crop=faces" alt="Model in a grey checked blazer, white shirt and black tie against a pale studio wall" width="700" height="900" loading="lazy" decoding="async">
+          </div>
+          <figcaption><span>04</span> Tailored Chaos <em>— Grey</em></figcaption>
+        </figure>
+        <figure class="look look--e" data-parallax="0.04">
+          <div class="look-img" data-reveal="clip">
+            <img src="https://images.unsplash.com/photo-1507680434567-5739c80be1ac?auto=format&fit=crop&w=700&h=700&q=80" alt="Close-up of a model adjusting a black overshirt cuff over a white watch strap" width="700" height="700" loading="lazy" decoding="async">
+          </div>
+          <figcaption><span>05</span> Details, Details <em>— The cuff</em></figcaption>
+        </figure>
+      </div>
+    </div>
+
+    <div class="lookbook-foot" data-reveal>
+      <p>Every look is layered from Drop 04 — six limited pieces, 120 of each, never restocked.</p>
+      <a class="btn btn--ghost" href="#drop"><span>Shop all pieces</span><svg class="ico"><use href="#i-arrow-up"/></svg></a>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════ BIG OUTLINE MARQUEE ══════════ -->
+<div class="big-marquee" aria-hidden="true">
+  <div class="big-track" id="bigTrack">
+    <span>Noctis</span><svg class="ico big-star"><use href="#i-star"/></svg>
+    <span class="big-outline">Wear the night</span><svg class="ico big-star"><use href="#i-star"/></svg>
+    <span>Noctis</span><svg class="ico big-star"><use href="#i-star"/></svg>
+    <span class="big-outline">Wear the night</span><svg class="ico big-star"><use href="#i-star"/></svg>
+  </div>
+</div>
+
+<!-- ══════════ REVIEWS ══════════ -->
+<section class="reviews section" id="reviews" aria-labelledby="reviews-title">
+  <div class="container reviews-head">
+    <div>
+      <div class="section-head section-head--flush" data-reveal>
+        <span class="eyebrow"><i class="dot" aria-hidden="true"></i> 04 — Word on the street</span>
+      </div>
+      <h2 class="display" id="reviews-title" data-reveal>Worn &amp; <em>sworn by.</em></h2>
+    </div>
+    <div class="rating" data-reveal style="--d:120ms">
+      <span class="rating-num">4.9</span>
+      <div class="rating-meta">
+        <span class="stars" aria-label="Rated 4.9 out of 5">★★★★★</span>
+        <small>Average across 1,200+ verified buyers</small>
+      </div>
+    </div>
+  </div>
+
+  <div class="marquee reviews-marquee" aria-label="Customer reviews">
+    <div class="marquee-track reviews-track" id="reviewsTrack">
+      <div class="marquee-group">
+
+        <article class="review-card">
+          <div class="review-top"><span class="stars" aria-label="5 out of 5 stars">★★★★★</span><span class="review-product">Static Hoodie</span></div>
+          <p class="review-quote">“The hoodie has ruined every other hoodie for me. The weight, the cut — it feels like it was made for me.”</p>
+          <div class="review-author"><span class="avatar" aria-hidden="true">AR</span><span><strong>Adam R.</strong><small>London · Verified buyer</small></span><svg class="ico review-check"><use href="#i-check"/></svg></div>
+        </article>
+
+        <article class="review-card">
+          <div class="review-top"><span class="stars" aria-label="5 out of 5 stars">★★★★★</span><span class="review-product">Midnight Tee</span></div>
+          <p class="review-quote">“Finally a black tee that doesn't fade or lose its shape. I've already ordered two more — that says it all.”</p>
+          <div class="review-author"><span class="avatar" aria-hidden="true">MK</span><span><strong>Maya K.</strong><small>Toronto · Verified buyer</small></span><svg class="ico review-check"><use href="#i-check"/></svg></div>
+        </article>
+
+        <article class="review-card">
+          <div class="review-top"><span class="stars" aria-label="5 out of 5 stars">★★★★★</span><span class="review-product">Afterhours Bomber</span></div>
+          <p class="review-quote">“Wore the bomber to a gallery opening and got stopped three times. It's that kind of piece. Worth every penny.”</p>
+          <div class="review-author"><span class="avatar" aria-hidden="true">TA</span><span><strong>Theo A.</strong><small>Lagos · Verified buyer</small></span><svg class="ico review-check"><use href="#i-check"/></svg></div>
+        </article>
+
+        <article class="review-card">
+          <div class="review-top"><span class="stars" aria-label="5 out of 5 stars">★★★★★</span><span class="review-product">Field Overshirt</span></div>
+          <p class="review-quote">“The packaging alone felt like a gift. The overshirt is even better in person — the colour is perfect.”</p>
+          <div class="review-author"><span class="avatar" aria-hidden="true">SM</span><span><strong>Sofia M.</strong><small>Lisbon · Verified buyer</small></span><svg class="ico review-check"><use href="#i-check"/></svg></div>
+        </article>
+
+        <article class="review-card">
+          <div class="review-top"><span class="stars" aria-label="5 out of 5 stars">★★★★★</span><span class="review-product">Ghost Graphic Tee</span></div>
+          <p class="review-quote">“Sizing is spot on and the quality is unreal for the price. This is my new uniform — already eyeing the next drop.”</p>
+          <div class="review-author"><span class="avatar" aria-hidden="true">JP</span><span><strong>Jonah P.</strong><small>Berlin · Verified buyer</small></span><svg class="ico review-check"><use href="#i-check"/></svg></div>
+        </article>
+
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════ NEWSLETTER ══════════ -->
+<section class="newsletter section" id="newsletter" aria-labelledby="newsletter-title">
+  <div class="container">
+    <div class="news-card" data-reveal>
+      <svg class="news-burst" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-star"/></svg>
+      <span class="eyebrow news-eyebrow"><i class="dot dot--dark" aria-hidden="true"></i> 05 — The list</span>
+      <h2 class="news-title" id="newsletter-title">Join the <em>night shift.</em></h2>
+      <p class="news-copy">First access to drops, private restocks and 10% off your first order. No noise — just the good stuff, after dark.</p>
+
+      <form class="news-form" id="newsForm" novalidate>
+        <label class="sr-only" for="newsEmail">Email address</label>
+        <div class="news-field" id="newsField">
+          <input id="newsEmail" name="email" type="email" inputmode="email" autocomplete="email" placeholder="your@email.com" required aria-describedby="newsMsg">
+          <button class="btn btn--dark" id="newsBtn" type="submit"><span id="newsBtnLabel">Get early access</span><svg class="ico"><use href="#i-arrow"/></svg></button>
+        </div>
+        <p class="news-msg" id="newsMsg" role="status" aria-live="polite"></p>
+      </form>
+      <p class="news-small">By joining you agree to receive NOCTIS emails. Unsubscribe anytime.</p>
+      <span class="news-since" aria-hidden="true">Est. 2019 — Wear the night</span>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<!-- ══════════ FOOTER ══════════ -->
+<footer class="site-footer" aria-labelledby="footer-heading">
+  <h2 class="sr-only" id="footer-heading">Footer</h2>
+  <div class="container footer-grid">
+    <div class="footer-brand">
+      <a class="logo" href="#top" aria-label="NOCTIS — back to top">NOCTIS<sup>®</sup></a>
+      <p class="footer-tagline">Wear the night.<br>Independent clothing studio, est. 2019.</p>
+      <span class="footer-live"><i class="dot" aria-hidden="true"></i> <span id="footerLiveText">Drop 04 — After Hours is live</span></span>
+    </div>
+    <nav class="footer-col" aria-label="Explore">
+      <h3>Explore</h3>
+      <a href="#drop">The Drop</a>
+      <a href="#manifesto">Manifesto</a>
+      <a href="#lookbook">Lookbook</a>
+      <a href="#reviews">Reviews</a>
+    </nav>
+    <div class="footer-col">
+      <h3>Follow</h3>
+      <a href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer">Instagram <span aria-hidden="true">↗</span></a>
+      <a href="https://www.tiktok.com/" target="_blank" rel="noopener noreferrer">TikTok <span aria-hidden="true">↗</span></a>
+      <a href="https://www.pinterest.com/" target="_blank" rel="noopener noreferrer">Pinterest <span aria-hidden="true">↗</span></a>
+      <a href="https://www.youtube.com/" target="_blank" rel="noopener noreferrer">YouTube <span aria-hidden="true">↗</span></a>
+    </div>
+    <div class="footer-col">
+      <h3>Contact</h3>
+      <a href="mailto:hello@noctis.studio">hello@noctis.studio</a>
+      <p>Studio 04, East London</p>
+      <p>Mon–Fri · 9–18 GMT</p>
+    </div>
+  </div>
+  <div class="container footer-bottom">
+    <span>© <span id="year">2026</span> NOCTIS Studio. All rights reserved.</span>
+    <span class="footer-note">Demo storefront · No real orders are processed.</span>
+    <button class="footer-admin" id="adminOpen" type="button" aria-haspopup="dialog" title="Staff access — Ctrl+Shift+A"><svg class="ico" aria-hidden="true"><use href="#i-lock"/></svg> Studio login</button>
+    <button class="to-top" id="toTop" type="button">Back to top <svg class="ico"><use href="#i-arrow-down"/></svg></button>
+  </div>
+  <div class="footer-word" aria-hidden="true">NOCTIS</div>
+</footer>
+
+<!-- ══════════ CART DRAWER ══════════ -->
+<div class="cart-shell" id="cartShell" aria-hidden="true">
+  <div class="cart-backdrop" id="cartBackdrop"></div>
+  <aside class="cart-panel" id="cartPanel" role="dialog" aria-modal="true" aria-labelledby="cartTitle">
+    <div class="cart-head">
+      <h2 id="cartTitle">Your bag <sup id="cartCountLabel">(0)</sup></h2>
+      <button class="icon-btn" id="cartClose" type="button" aria-label="Close bag"><svg class="ico"><use href="#i-close"/></svg></button>
+    </div>
+    <div class="cart-ship">
+      <p id="shipMsg">Free shipping on orders over $150.</p>
+      <div class="ship-bar" aria-hidden="true"><span id="shipBar"></span></div>
+    </div>
+    <div class="cart-body">
+      <div class="cart-items" id="cartItems"></div>
+      <div class="cart-empty" id="cartEmpty">
+        <span class="cart-empty-ico" aria-hidden="true"><svg class="ico"><use href="#i-bag"/></svg></span>
+        <h3>Your bag is empty.</h3>
+        <p>The night is young. Let's find your next uniform.</p>
+        <button class="btn btn--accent" id="cartShopBtn" type="button"><span>Explore the drop</span><svg class="ico"><use href="#i-arrow"/></svg></button>
+      </div>
+    </div>
+    <div class="cart-foot" id="cartFoot">
+      <div class="cart-row"><span>Subtotal</span><strong id="cartSubtotal">$0</strong></div>
+      <form class="cart-promo" id="promoForm" novalidate>
+        <label class="sr-only" for="promoInput">Promo code</label>
+        <input id="promoInput" type="text" placeholder="Promo code" autocomplete="off" autocapitalize="characters" spellcheck="false" maxlength="24">
+        <button class="cart-promo-btn" id="promoApply" type="submit">Apply</button>
+      </form>
+      <p class="cart-promo-msg" id="promoMsg" role="status" aria-live="polite"></p>
+      <div class="cart-row cart-row--discount" id="cartDiscountRow" hidden>
+        <span>Promo <b id="promoCodeLabel"></b> <button type="button" class="promo-remove" id="promoRemove" aria-label="Remove promo code">×</button></span>
+        <strong id="cartDiscount">−$0</strong>
+      </div>
+      <p class="cart-note">Shipping &amp; taxes calculated at checkout. Limited pieces are not reserved.</p>
+      <button class="btn btn--accent btn--full" id="checkoutBtn" type="button"><span id="checkoutLabel">Checkout</span><svg class="ico"><use href="#i-arrow"/></svg></button>
+      <button class="cart-continue" id="cartContinue" type="button">or continue shopping</button>
+    </div>
+  </aside>
+</div>
+
+<!-- ══════════ QUICK VIEW MODAL ══════════ -->
+<div class="quick-shell" id="quickShell" aria-hidden="true">
+  <div class="quick-backdrop" id="quickBackdrop"></div>
+  <div class="quick-dialog" id="quickDialog" role="dialog" aria-modal="true" aria-labelledby="quickTitle" tabindex="-1">
+    <button class="icon-btn quick-close" id="quickClose" type="button" aria-label="Close quick view"><svg class="ico"><use href="#i-close"/></svg></button>
+    <div class="quick-grid" id="quickBody"></div>
+  </div>
+</div>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<!-- ══════════ ADMIN STUDIO (passcode protected) ══════════ -->
+<div class="admin-shell" id="adminShell" aria-hidden="true">
+  <div class="admin-backdrop" id="adminBackdrop"></div>
+  <div class="admin-panel" id="adminPanel" role="dialog" aria-modal="true" aria-labelledby="adminTitle" tabindex="-1"></div>
+</div>
+
+<!-- ══════════ CATALOG DATA — edit here or via Studio login ══════════ -->
+<script type="application/json" id="catalog-data">
+{
+  "settings": {
+    "announcement": "Drop 04 — After Hours is live",
+    "freeShip": 150,
+    "promoCode": "NIGHT10",
+    "promoPercent": 10,
+    "featuredId": "bomber",
+    "dropEndsAt": "2027-01-15T23:59"
+  },
+  "products": [
+    {
+      "id": "midnight-tee",
+      "name": "Midnight Tee",
+      "price": 58,
+      "compareAt": 0,
+      "cat": "Heavyweight organic cotton",
+      "tag": "Best seller",
+      "hot": true,
+      "sizes": ["XS", "S", "M", "L", "XL", "XXL"],
+      "color": "Volcanic black",
+      "desc": "A 280gsm boxy tee with a ribbed collar, dropped shoulders and a woven NOCTIS tab. Garment-dyed in volcanic black so it only gets better with every wash.",
+      "alt": "Midnight Tee — black organic cotton t-shirt with small NOCTIS chest print on a wooden hanger",
+      "img": "https://images.unsplash.com/photo-1583743814966-8936f5b7be1a?auto=format&fit=crop&w=700&h=875&q=78",
+      "thumb": "https://images.unsplash.com/photo-1583743814966-8936f5b7be1a?auto=format&fit=crop&w=160&h=200&q=70",
+      "visible": true
+    },
+    {
+      "id": "bomber",
+      "name": "Afterhours Bomber",
+      "price": 210,
+      "compareAt": 0,
+      "cat": "Washed satin · Burnt clay",
+      "tag": "New",
+      "hot": true,
+      "sizes": ["S", "M", "L", "XL"],
+      "color": "Burnt clay",
+      "desc": "Cropped, lightly padded and cut from brushed satin in burnt clay. Ribbed cuffs, concealed zip and one inside pocket sized for the essentials.",
+      "alt": "Afterhours Bomber — burnt-clay washed satin bomber jacket held on a hanger against a warm grey wall",
+      "img": "https://images.unsplash.com/photo-1591047139829-d91aecb6caea?auto=format&fit=crop&w=700&h=875&q=78",
+      "thumb": "https://images.unsplash.com/photo-1591047139829-d91aecb6caea?auto=format&fit=crop&w=160&h=200&q=70",
+      "visible": true
+    },
+    {
+      "id": "ghost-tee",
+      "name": "Ghost Graphic Tee",
+      "price": 64,
+      "compareAt": 0,
+      "cat": "Relaxed fit · Hand-pulled print",
+      "tag": "Limited",
+      "hot": false,
+      "sizes": ["XS", "S", "M", "L", "XL"],
+      "color": "Faded black",
+      "desc": "A cracked skeleton-hand print on soft-washed organic cotton. Every print is pulled by hand, so no two are exactly alike — like the night that inspired it.",
+      "alt": "Model with long blonde hair wearing the Ghost Graphic Tee with a white skeleton-hand print against a pink wall",
+      "img": "https://images.unsplash.com/photo-1503342217505-b0a15ec3261c?auto=format&fit=crop&w=700&h=875&q=78&crop=faces",
+      "thumb": "https://images.unsplash.com/photo-1503342217505-b0a15ec3261c?auto=format&fit=crop&w=160&h=200&q=70&crop=faces",
+      "visible": true
+    },
+    {
+      "id": "static-hoodie",
+      "name": "Static Hoodie",
+      "price": 128,
+      "compareAt": 0,
+      "cat": "420gsm brushed fleece",
+      "tag": "New",
+      "hot": true,
+      "sizes": ["S", "M", "L", "XL", "XXL"],
+      "color": "Terracotta",
+      "desc": "Our heaviest hoodie yet. Double-lined hood, dropped shoulders and a boxy fit that holds its shape. Brushed on the inside, built for long nights outside.",
+      "alt": "Model seen from behind wearing the Static Hoodie in terracotta on dark concrete steps",
+      "img": "https://images.unsplash.com/photo-1578768079052-aa76e52ff62e?auto=format&fit=crop&w=700&h=875&q=78",
+      "thumb": "https://images.unsplash.com/photo-1578768079052-aa76e52ff62e?auto=format&fit=crop&w=160&h=200&q=70",
+      "visible": true
+    },
+    {
+      "id": "field-overshirt",
+      "name": "Field Overshirt",
+      "price": 185,
+      "compareAt": 220,
+      "cat": "Garment-dyed cotton twill",
+      "tag": "Sale",
+      "hot": true,
+      "sizes": ["S", "M", "L", "XL"],
+      "color": "Washed olive",
+      "desc": "A layering workhorse in garment-dyed olive twill. Four utility pockets, a soft corduroy collar and a lived-in feel from the very first wear.",
+      "alt": "Model in a beanie wearing the olive Field Overshirt layered over a white tee",
+      "img": "https://images.unsplash.com/photo-1544022613-e87ca75a784a?auto=format&fit=crop&w=700&h=875&q=78",
+      "thumb": "https://images.unsplash.com/photo-1544022613-e87ca75a784a?auto=format&fit=crop&w=160&h=200&q=70",
+      "visible": true
+    },
+    {
+      "id": "eclipse-shades",
+      "name": "Eclipse Shades",
+      "price": 95,
+      "compareAt": 0,
+      "cat": "Italian acetate · UV400",
+      "tag": "Accessory",
+      "hot": false,
+      "sizes": ["One size"],
+      "color": "Black / Smoke",
+      "desc": "Hand-polished black acetate with smoke lenses and a clean, slightly angular silhouette. UV400 protection, because the after-hours can be bright.",
+      "alt": "Eclipse Shades — black acetate sunglasses with smoke lenses on a clean off-white surface",
+      "img": "https://images.unsplash.com/photo-1572635196237-14b3f281503f?auto=format&fit=crop&w=700&h=875&q=78",
+      "thumb": "https://images.unsplash.com/photo-1572635196237-14b3f281503f?auto=format&fit=crop&w=160&h=200&q=70",
+      "visible": true
+    }
+  ]
+}
+</script>
+
+<script src="app.js"></script>
+</body>
+</html>
